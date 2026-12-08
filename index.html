@@ -7,7 +7,7 @@
 <meta name="description" content="Mallika Rao helps leaders and founders navigate tough career and life transitions with calm, clarity and confidence. Creator of the InnerEdge™ Method.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* Palette — coolors.co/palette/edede9-d6ccc2-f5ebe0-e3d5ca-d5bdaf
    + depth tones derived from the same warm hue for text, bands and buttons */
@@ -986,6 +986,125 @@ h4{font-family:var(--head)}
   .trusted .logos img{margin-right:0}
   .trusted .logos img.dup{display:none!important}
 }
+
+/* =====================================================
+   THEME — MIDNIGHT TEAL & GOLD
+   Night water (#0C1A22), teal depth (#17343A), warm gold
+   inner edge (#C6A15E), cream text. Two light "still water"
+   sections (About, Stories) give the page rhythm.
+   ===================================================== */
+:root{
+  --ink:#0C1A22;--ink-2:#122630;--deep:#17343A;--sea:#2C5B5C;
+  --gold:#C6A15E;--gold-2:#E2C58E;--sand:#F4EEE4;--paper:#FBF8F2;
+  --espresso:#EFE8DC;--text:#CFD3CF;--muted:#94A6A8;
+  --clay:#C6A15E;--clay-dark:#D9B878;--rose:#E2C58E;
+  --linen:#122630;--champagne:#17343A;--timber:#24404A;--alabaster:#0C1A22;--dogwood:#E2C58E;
+  --card:#11252E;--hair:rgba(239,232,220,.1);
+  --on-dark:#EFE8DC;--on-dark-muted:#94A6A8;
+  --shadow:0 24px 50px -30px rgba(0,0,0,.6);
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --head:"Manrope",system-ui,-apple-system,Segoe UI,sans-serif;
+  --body:"Manrope",system-ui,-apple-system,Segoe UI,sans-serif;
+  color-scheme:dark;
+}
+/* light "still water" sections + the contact form */
+.about,#stories,.reset,.form{
+  --espresso:#14232A;--text:#2B3A40;--muted:#5C6B70;
+  --clay:#9A7634;--clay-dark:#7E5F27;--rose:#8A6A2E;--dogwood:#C6A15E;
+  --linen:#EFE7DA;--card:#FFFFFF;--hair:rgba(20,35,42,.12);--timber:#E4DACB;
+  color-scheme:light;
+}
+
+body{background:var(--ink);color:var(--text)}
+h1,h2{font-weight:400;letter-spacing:-.02em}
+.hero h1{font-weight:300;letter-spacing:-.03em}
+.hero h1 .role,.accent,.featured blockquote,.s-card blockquote,.about p.lead,.quote blockquote,.why .big{font-weight:300}
+.brand{font-weight:500;font-size:24px}
+.btn{font-weight:600}
+
+/* nav */
+.nav{background:rgba(12,26,34,.82);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2)}
+.nav.scrolled{border-color:var(--hair)}
+.links a:not(.btn){color:var(--muted)}
+.links a:not(.btn):hover{color:var(--espresso)}
+body.menu-open .nav{background:var(--ink-2)}
+
+/* buttons: gold on night */
+.btn-primary,.about .btn-primary,#stories .btn-primary,.reset .btn-primary,.form .btn-primary,.method-foot .btn-primary,.reset-card .btn-primary{background:var(--gold);color:var(--ink)}
+.btn-primary:hover{background:#D9B878}
+.btn-outline-dark{border-color:rgba(239,232,220,.28);color:var(--espresso);background:transparent}
+.btn-outline-dark:hover{background:var(--espresso);color:var(--ink);border-color:var(--espresso)}
+.btn-light{background:transparent;color:var(--espresso);border:1px solid var(--hair)}
+.btn-light:hover{background:var(--espresso);color:var(--ink)}
+#stories .btn-light:hover{color:#fff}
+
+/* hero: night water with faint light lines */
+.hero{background:
+  radial-gradient(48% 60% at 78% 38%,rgba(44,91,92,.42),transparent 70%),
+  radial-gradient(40% 50% at 10% 0%,rgba(198,161,94,.10),transparent 70%),
+  repeating-linear-gradient(180deg,rgba(239,232,220,.028) 0 1px,transparent 1px 7px),
+  var(--ink)}
+.hero h1 .role{color:var(--gold-2)}
+.portrait .line{border-color:rgba(198,161,94,.5)}
+.portrait .ph,.about-img .ph,.speak-img{box-shadow:0 40px 80px -40px rgba(0,0,0,.75)}
+.portrait .chip{background:rgba(18,38,48,.88);border:1px solid rgba(239,232,220,.12);color:var(--espresso);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.hero .creds{border-top-color:var(--hair)}
+.hero .creds>div{border-color:var(--hair)!important}
+
+/* trusted logos on dark */
+.trusted{background:#0F2029;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.trusted .logos img,.trusted .logos img.dup{filter:brightness(0) invert(1)!important;opacity:1!important}
+.trusted .logos img:hover{opacity:1!important}
+.trusted .logos img[src*="ikea"],.trusted .logos img[src*="salesforce"]{filter:grayscale(1) invert(1) brightness(1.6) contrast(1.4)!important}
+
+
+/* section rhythm */
+.bg-dark{background:var(--deep);color:var(--on-dark)}
+.bg-dark h2,.bg-dark h3{color:var(--on-dark)}
+.proof{background:linear-gradient(180deg,var(--deep),#143039)}
+.proof .n{color:var(--gold-2)}
+.proof .grid>div{border-color:rgba(239,232,220,.12)!important}
+.why{background:var(--ink)}
+#paths{background:var(--ink-2)}
+.quote{background:radial-gradient(55% 80% at 50% 0%,rgba(198,161,94,.12),transparent 70%),linear-gradient(180deg,#0F2A30,var(--ink))}
+.quote blockquote em{color:var(--gold-2)}
+.quote blockquote::before{color:var(--gold)}
+.about.bg-champagne,.about{background:var(--sand)}
+#method{background:var(--ink)}
+.speak.bg-linen{background:var(--ink-2)}
+#stories{background:var(--paper)}
+.reset{background:var(--paper)}
+.contact.bg-dark{background:radial-gradient(60% 80% at 0% 0%,rgba(44,91,92,.35),transparent 70%),var(--deep)}
+.contact .direct a{color:var(--on-dark)}
+.contact .direct i{background:rgba(239,232,220,.08);color:var(--gold-2)}
+.closing{background:radial-gradient(50% 70% at 50% 0%,rgba(198,161,94,.14),transparent 70%),linear-gradient(180deg,var(--ink-2),var(--ink))}
+footer{background:#0A161C;border-top:1px solid var(--hair)}
+.socials a{background:transparent;border:1px solid var(--hair);color:var(--espresso)}
+.socials a:hover{background:var(--gold);color:var(--ink)}
+
+/* surfaces */
+.path,.step,.talk,.featured,.s-card,.about .not div,.creds-card{background:var(--card)}
+.chips span{border-color:rgba(239,232,220,.16);color:var(--text)}
+.path.signature{background:linear-gradient(165deg,#163039,#11252E);border:1px solid rgba(198,161,94,.45)}
+.path.signature h3{color:var(--espresso)}
+.path li::before,.path.signature li::before{background-color:rgba(198,161,94,.1);border-color:rgba(198,161,94,.4);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.5 2.5L14 7.5' fill='none' stroke='%23C6A15E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.path .tag,.path.signature .tag{background:rgba(198,161,94,.14);color:var(--gold-2)}
+.method-foot{background:linear-gradient(120deg,#163039,var(--ink-2));border:1px solid rgba(198,161,94,.3)}
+.talk .i{background:rgba(198,161,94,.12);color:var(--gold-2)}
+.talk:hover{border-color:rgba(198,161,94,.4)}
+.mark{background-image:linear-gradient(transparent 88%,rgba(198,161,94,.7) 88%)}
+.steps::before{background:var(--hair)}
+.featured{background:var(--linen)}
+.featured::before{color:var(--gold)}
+.reset-card{background:var(--linen);border-color:var(--hair)}
+.av{color:#fff}
+.form{background:var(--paper);box-shadow:0 40px 80px -30px rgba(0,0,0,.55)!important}
+.form h3,.bg-dark .form h3{color:var(--espresso)}
+.field input,.field select,.field textarea{background:#fff;border-color:var(--hair);color:var(--text)}
+.progress{background:linear-gradient(90deg,var(--gold),var(--gold-2))}
+.mobile-menu.open{background:var(--ink-2)}
+::selection{background:rgba(198,161,94,.35);color:#fff}
+.mobile-menu a.btn,.mobile-menu a.btn:hover{background:var(--gold)!important;color:var(--ink)!important;border-color:var(--gold)!important}
 </style>
 </head>
 <body>
